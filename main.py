@@ -1,7 +1,9 @@
 import pygame
 
+from circleshape import CircleShape
 from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 from logger import log_state
+from player import Player
 
 
 def main():
